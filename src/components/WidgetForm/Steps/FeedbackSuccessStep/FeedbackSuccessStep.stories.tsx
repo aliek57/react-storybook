@@ -1,10 +1,10 @@
 import { Popover } from '@headlessui/react'
 import { Meta, StoryObj } from '@storybook/react'
-import { FeedbackTypeStep } from './FeedbackTypeStep'
+import { FeedbackSuccessStep } from '../FeedbackSuccessStep/FeedbackSuccessStep'
 
 export default {
-  title: 'Widget UI/FeedbackTypeStep',
-  component: FeedbackTypeStep,
+  title: 'Widget UI/FeedbackSuccessStep',
+  component: FeedbackSuccessStep,
   decorators: [
     (Story) => {
       return (

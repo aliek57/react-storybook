@@ -1,9 +1,9 @@
 import { Meta, StoryObj } from '@storybook/react'
-import { Widget } from './Widget'
+import { Loading } from '../Loading/Loading'
 
 export default {
-  title: 'Widget',
-  component: Widget,
+  title: 'Components/Loading',
+  component: Loading,
 } as Meta
 
 export const Default: StoryObj = {}
